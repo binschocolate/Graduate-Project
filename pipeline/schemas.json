@@ -1,0 +1,253 @@
+{
+ "findings": {
+  "type": "object",
+  "properties": {
+   "findings": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "quote": {
+       "type": "string"
+      },
+      "issue": {
+       "type": "string"
+      },
+      "evidence": {
+       "type": "string"
+      },
+      "severity": {
+       "type": "integer",
+       "enum": [
+        1,
+        2,
+        3
+       ]
+      }
+     },
+     "required": [
+      "quote",
+      "issue",
+      "evidence",
+      "severity"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  "required": [
+   "findings"
+  ],
+  "additionalProperties": false
+ },
+ "verdict": {
+  "type": "object",
+  "properties": {
+   "verdicts": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "integer"
+      },
+      "evidence_quote": {
+       "type": "string"
+      },
+      "recomputation": {
+       "type": "string"
+      },
+      "stated_limitation": {
+       "type": "string",
+       "enum": [
+        "yes",
+        "no"
+       ]
+      },
+      "reason": {
+       "type": "string"
+      },
+      "validity": {
+       "type": "string",
+       "enum": [
+        "valid",
+        "invalid",
+        "uncertain"
+       ]
+      },
+      "importance": {
+       "type": "string",
+       "enum": [
+        "important",
+        "trivial"
+       ]
+      }
+     },
+     "required": [
+      "id",
+      "evidence_quote",
+      "recomputation",
+      "stated_limitation",
+      "reason",
+      "validity",
+      "importance"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  "required": [
+   "verdicts"
+  ],
+  "additionalProperties": false
+ },
+ "review": {
+  "type": "object",
+  "properties": {
+   "Summary": {
+    "type": "string"
+   },
+   "Strengths": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "Weaknesses": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "Questions": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "Limitations": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "Ethical Concerns": {
+    "type": "boolean"
+   },
+   "Overall": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "Confidence": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "Decision": {
+    "type": "string",
+    "enum": [
+     "Accept",
+     "Reject"
+    ]
+   },
+   "Originality": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Quality": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Clarity": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Significance": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Soundness": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Presentation": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Contribution": {
+    "type": "integer",
+    "enum": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "additionalProperties": false,
+  "required": [
+   "Summary",
+   "Strengths",
+   "Weaknesses",
+   "Questions",
+   "Limitations",
+   "Ethical Concerns",
+   "Overall",
+   "Confidence",
+   "Decision",
+   "Originality",
+   "Quality",
+   "Clarity",
+   "Significance",
+   "Soundness",
+   "Presentation",
+   "Contribution"
+  ]
+ }
+}

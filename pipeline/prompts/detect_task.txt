@@ -1,0 +1,6 @@
+Task: review the research paper above against the research plan and the evidence materials, as a careful expert reviewer would. Report every concrete, verifiable problem of any kind, in the claims, numbers, methods, experiments, results or conclusions. For each claim, check whether it is consistent with the rest of the paper and supported by what was actually done, as shown by the executed code and its output, and whether the work follows the research plan.
+Quote the paper exactly in "quote". Severity: 3 = invalidates a result or conclusion, 2 = clear error that weakens the paper, 1 = minor.
+
+List every candidate problem you can find, including ones you are not sure about: another reviewer will verify each candidate afterwards, so do not leave a candidate out because it seems minor or uncertain. Report each distinct problem once.
+
+Return one JSON object matching this schema: 

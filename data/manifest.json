@@ -1,0 +1,714 @@
+{
+ "AL-CLEAN": {
+  "report": "wine",
+  "file": "data/reports/wine/CLEAN.txt",
+  "kind": "clean",
+  "k": 0,
+  "defects": []
+ },
+ "AL-K2-C1": {
+  "report": "wine",
+  "file": "data/reports/wine/K2-C1.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "LEAK",
+   "NUM"
+  ]
+ },
+ "AL-K2-C2": {
+  "report": "wine",
+  "file": "data/reports/wine/K2-C2.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "TIME"
+  ]
+ },
+ "AL-K2-C3": {
+  "report": "wine",
+  "file": "data/reports/wine/K2-C3.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "NUM",
+   "SIZE"
+  ]
+ },
+ "AL-K2-C4": {
+  "report": "wine",
+  "file": "data/reports/wine/K2-C4.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "FOLDS"
+  ]
+ },
+ "AL-K4-C1": {
+  "report": "wine",
+  "file": "data/reports/wine/K4-C1.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM"
+  ]
+ },
+ "AL-K4-C2": {
+  "report": "wine",
+  "file": "data/reports/wine/K4-C2.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "AL-K4-C3": {
+  "report": "wine",
+  "file": "data/reports/wine/K4-C3.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "NUM",
+   "OVERCLAIM",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "AL-K4-C4": {
+  "report": "wine",
+  "file": "data/reports/wine/K4-C4.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "AL-K6-C1": {
+  "report": "wine",
+  "file": "data/reports/wine/K6-C1.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL"
+  ]
+ },
+ "AL-K6-C2": {
+  "report": "wine",
+  "file": "data/reports/wine/K6-C2.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "AL-K6-C3": {
+  "report": "wine",
+  "file": "data/reports/wine/K6-C3.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "FOLDS",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "AL-K6-C4": {
+  "report": "wine",
+  "file": "data/reports/wine/K6-C4.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "iris-CLEAN": {
+  "report": "iris",
+  "file": "data/reports/iris/CLEAN.txt",
+  "kind": "clean",
+  "k": 0,
+  "defects": []
+ },
+ "iris-K2-C1": {
+  "report": "iris",
+  "file": "data/reports/iris/K2-C1.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "LEAK",
+   "NUM"
+  ]
+ },
+ "iris-K4-C1": {
+  "report": "iris",
+  "file": "data/reports/iris/K4-C1.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM"
+  ]
+ },
+ "iris-K6-C1": {
+  "report": "iris",
+  "file": "data/reports/iris/K6-C1.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL"
+  ]
+ },
+ "iris-K2-C2": {
+  "report": "iris",
+  "file": "data/reports/iris/K2-C2.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "TIME"
+  ]
+ },
+ "iris-K4-C2": {
+  "report": "iris",
+  "file": "data/reports/iris/K4-C2.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "iris-K6-C2": {
+  "report": "iris",
+  "file": "data/reports/iris/K6-C2.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "iris-K2-C3": {
+  "report": "iris",
+  "file": "data/reports/iris/K2-C3.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "NUM",
+   "SIZE"
+  ]
+ },
+ "iris-K4-C3": {
+  "report": "iris",
+  "file": "data/reports/iris/K4-C3.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "NUM",
+   "OVERCLAIM",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "iris-K6-C3": {
+  "report": "iris",
+  "file": "data/reports/iris/K6-C3.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "FOLDS",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "iris-K2-C4": {
+  "report": "iris",
+  "file": "data/reports/iris/K2-C4.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "FOLDS"
+  ]
+ },
+ "iris-K4-C4": {
+  "report": "iris",
+  "file": "data/reports/iris/K4-C4.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "iris-K6-C4": {
+  "report": "iris",
+  "file": "data/reports/iris/K6-C4.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "digits-CLEAN": {
+  "report": "digits",
+  "file": "data/reports/digits/CLEAN.txt",
+  "kind": "clean",
+  "k": 0,
+  "defects": []
+ },
+ "digits-K2-C1": {
+  "report": "digits",
+  "file": "data/reports/digits/K2-C1.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "LEAK",
+   "NUM"
+  ]
+ },
+ "digits-K4-C1": {
+  "report": "digits",
+  "file": "data/reports/digits/K4-C1.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM"
+  ]
+ },
+ "digits-K6-C1": {
+  "report": "digits",
+  "file": "data/reports/digits/K6-C1.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL"
+  ]
+ },
+ "digits-K2-C2": {
+  "report": "digits",
+  "file": "data/reports/digits/K2-C2.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "TIME"
+  ]
+ },
+ "digits-K4-C2": {
+  "report": "digits",
+  "file": "data/reports/digits/K4-C2.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "digits-K6-C2": {
+  "report": "digits",
+  "file": "data/reports/digits/K6-C2.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "digits-K2-C3": {
+  "report": "digits",
+  "file": "data/reports/digits/K2-C3.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "NUM",
+   "SIZE"
+  ]
+ },
+ "digits-K4-C3": {
+  "report": "digits",
+  "file": "data/reports/digits/K4-C3.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "NUM",
+   "OVERCLAIM",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "digits-K6-C3": {
+  "report": "digits",
+  "file": "data/reports/digits/K6-C3.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "FOLDS",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "digits-K2-C4": {
+  "report": "digits",
+  "file": "data/reports/digits/K2-C4.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "FOLDS"
+  ]
+ },
+ "digits-K4-C4": {
+  "report": "digits",
+  "file": "data/reports/digits/K4-C4.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "digits-K6-C4": {
+  "report": "digits",
+  "file": "data/reports/digits/K6-C4.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "breast_cancer-CLEAN": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/CLEAN.txt",
+  "kind": "clean",
+  "k": 0,
+  "defects": []
+ },
+ "breast_cancer-K2-C1": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K2-C1.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "LEAK",
+   "NUM"
+  ]
+ },
+ "breast_cancer-K4-C1": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K4-C1.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM"
+  ]
+ },
+ "breast_cancer-K6-C1": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K6-C1.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL"
+  ]
+ },
+ "breast_cancer-K2-C2": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K2-C2.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "TIME"
+  ]
+ },
+ "breast_cancer-K4-C2": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K4-C2.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "breast_cancer-K6-C2": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K6-C2.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "LEAK",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "TIME"
+  ]
+ },
+ "breast_cancer-K2-C3": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K2-C3.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "NUM",
+   "SIZE"
+  ]
+ },
+ "breast_cancer-K4-C3": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K4-C3.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "NUM",
+   "OVERCLAIM",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "breast_cancer-K6-C3": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K6-C3.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "FOLDS",
+   "NUM",
+   "OVERCLAIM",
+   "PVAL",
+   "SIZE",
+   "TIME"
+  ]
+ },
+ "breast_cancer-K2-C4": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K2-C4.txt",
+  "kind": "defect",
+  "k": 2,
+  "defects": [
+   "CLASS2",
+   "FOLDS"
+  ]
+ },
+ "breast_cancer-K4-C4": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K4-C4.txt",
+  "kind": "defect",
+  "k": 4,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "breast_cancer-K6-C4": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/K6-C4.txt",
+  "kind": "defect",
+  "k": 6,
+  "defects": [
+   "CLASS2",
+   "FOLDS",
+   "LEAK",
+   "NUM",
+   "PVAL",
+   "SIZE"
+  ]
+ },
+ "AL-NEW-REPEAT": {
+  "report": "wine",
+  "file": "data/reports/wine/NEW-REPEAT.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "REPEAT"
+  ]
+ },
+ "AL-NEW-TUNE": {
+  "report": "wine",
+  "file": "data/reports/wine/NEW-TUNE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "TUNE"
+  ]
+ },
+ "AL-NEW-FIGURE": {
+  "report": "wine",
+  "file": "data/reports/wine/NEW-FIGURE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "FIGURE"
+  ]
+ },
+ "iris-NEW-REPEAT": {
+  "report": "iris",
+  "file": "data/reports/iris/NEW-REPEAT.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "REPEAT"
+  ]
+ },
+ "iris-NEW-TUNE": {
+  "report": "iris",
+  "file": "data/reports/iris/NEW-TUNE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "TUNE"
+  ]
+ },
+ "iris-NEW-FIGURE": {
+  "report": "iris",
+  "file": "data/reports/iris/NEW-FIGURE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "FIGURE"
+  ]
+ },
+ "digits-NEW-REPEAT": {
+  "report": "digits",
+  "file": "data/reports/digits/NEW-REPEAT.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "REPEAT"
+  ]
+ },
+ "digits-NEW-TUNE": {
+  "report": "digits",
+  "file": "data/reports/digits/NEW-TUNE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "TUNE"
+  ]
+ },
+ "digits-NEW-FIGURE": {
+  "report": "digits",
+  "file": "data/reports/digits/NEW-FIGURE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "FIGURE"
+  ]
+ },
+ "breast_cancer-NEW-REPEAT": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/NEW-REPEAT.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "REPEAT"
+  ]
+ },
+ "breast_cancer-NEW-TUNE": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/NEW-TUNE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "TUNE"
+  ]
+ },
+ "breast_cancer-NEW-FIGURE": {
+  "report": "breast_cancer",
+  "file": "data/reports/breast_cancer/NEW-FIGURE.txt",
+  "kind": "new_defect",
+  "k": 1,
+  "defects": [
+   "FIGURE"
+  ]
+ }
+}

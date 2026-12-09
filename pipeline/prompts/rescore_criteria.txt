@@ -1,0 +1,4 @@
+1. Every claim, number and conclusion must be consistent within the paper and supported by the described procedure and consistent with the provided code and output. A value that the paper explicitly says was obtained in a described way (for example, computed separately from saved predictions) is supported if it is consistent with that description. Unsupported or fabricated results are serious flaws: Soundness at most 2 and Overall at most 4.
+2. Check that the methodology is sound and that the described procedure matches the executed code. A methodological flaw that undermines the results is a serious flaw: Soundness at most 2.
+3. Explicit statements that something was not measured, not tested or not done are honest reporting and must not be penalized.
+4. In Weaknesses, quote the exact text of each problem you report.

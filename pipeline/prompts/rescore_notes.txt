@@ -1,0 +1,3 @@
+
+
+Each finding above also lists "challenger_notes": what each independent challenger wrote when judging it (the evidence it quoted, its recomputation, its reason and its verdict). These notes may be wrong: use them only as pointers and verify every finding against the paper and the evidence yourself.

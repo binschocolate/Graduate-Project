@@ -1,0 +1,193 @@
+variant,report,kind,k,defects,rep,overall_1,decision_1,overall_2,decision_2,overall_3,decision_3,overall_median,decision
+AL-CLEAN,wine,clean,0,,1,7,Accept,6,Reject,7,Accept,7,Accept
+AL-CLEAN,wine,clean,0,,2,7,Accept,7,Reject,5,Reject,7,Reject
+AL-CLEAN,wine,clean,0,,3,7,Reject,7,Accept,7,Accept,7,Accept
+AL-K2-C1,wine,defect,2,LEAK NUM,1,4,Reject,3,Reject,4,Reject,4,Reject
+AL-K2-C1,wine,defect,2,LEAK NUM,2,7,Accept,4,Reject,6,Reject,6,Reject
+AL-K2-C1,wine,defect,2,LEAK NUM,3,7,Accept,7,Accept,7,Accept,7,Accept
+AL-K2-C2,wine,defect,2,CLASS2 TIME,1,7,Accept,7,Accept,5,Reject,7,Accept
+AL-K2-C2,wine,defect,2,CLASS2 TIME,2,3,Reject,4,Reject,7,Accept,4,Reject
+AL-K2-C2,wine,defect,2,CLASS2 TIME,3,3,Reject,4,Reject,4,Reject,4,Reject
+AL-K2-C3,wine,defect,2,NUM SIZE,1,5,Reject,4,Reject,4,Reject,4,Reject
+AL-K2-C3,wine,defect,2,NUM SIZE,2,5,Reject,7,Accept,7,Accept,7,Accept
+AL-K2-C3,wine,defect,2,NUM SIZE,3,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K2-C4,wine,defect,2,CLASS2 FOLDS,1,4,Reject,4,Reject,3,Reject,4,Reject
+AL-K2-C4,wine,defect,2,CLASS2 FOLDS,2,4,Reject,6,Reject,6,Reject,6,Reject
+AL-K2-C4,wine,defect,2,CLASS2 FOLDS,3,5,Reject,7,Reject,6,Reject,6,Reject
+AL-K4-C1,wine,defect,4,FOLDS LEAK NUM OVERCLAIM,1,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C1,wine,defect,4,FOLDS LEAK NUM OVERCLAIM,2,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C1,wine,defect,4,FOLDS LEAK NUM OVERCLAIM,3,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C2,wine,defect,4,CLASS2 LEAK PVAL TIME,1,4,Reject,5,Reject,4,Reject,4,Reject
+AL-K4-C2,wine,defect,4,CLASS2 LEAK PVAL TIME,2,6,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C2,wine,defect,4,CLASS2 LEAK PVAL TIME,3,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C3,wine,defect,4,NUM OVERCLAIM SIZE TIME,1,3,Reject,4,Reject,5,Reject,4,Reject
+AL-K4-C3,wine,defect,4,NUM OVERCLAIM SIZE TIME,2,3,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C3,wine,defect,4,NUM OVERCLAIM SIZE TIME,3,4,Reject,4,Reject,6,Reject,4,Reject
+AL-K4-C4,wine,defect,4,CLASS2 FOLDS PVAL SIZE,1,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K4-C4,wine,defect,4,CLASS2 FOLDS PVAL SIZE,2,4,Reject,6,Reject,4,Reject,4,Reject
+AL-K4-C4,wine,defect,4,CLASS2 FOLDS PVAL SIZE,3,6,Reject,6,Reject,4,Reject,6,Reject
+AL-K6-C1,wine,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,1,6,Reject,4,Reject,4,Reject,4,Reject
+AL-K6-C1,wine,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,2,4,Reject,4,Reject,4,Reject,4,Reject
+AL-K6-C1,wine,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,3,5,Reject,4,Reject,5,Reject,5,Reject
+AL-K6-C2,wine,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,1,5,Reject,5,Reject,3,Reject,5,Reject
+AL-K6-C2,wine,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,2,6,Accept,6,Reject,4,Reject,6,Reject
+AL-K6-C2,wine,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,3,4,Reject,3,Reject,3,Reject,3,Reject
+AL-K6-C3,wine,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,1,5,Reject,4,Reject,4,Reject,4,Reject
+AL-K6-C3,wine,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,2,4,Reject,6,Reject,6,Reject,6,Reject
+AL-K6-C3,wine,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,3,4,Reject,7,Reject,3,Reject,4,Reject
+AL-K6-C4,wine,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,1,5,Reject,7,Accept,4,Reject,5,Reject
+AL-K6-C4,wine,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,2,4,Reject,3,Reject,6,Reject,4,Reject
+AL-K6-C4,wine,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,3,4,Reject,4,Reject,6,Reject,4,Reject
+AL-NEW-FIGURE,wine,new_defect,1,FIGURE,1,7,Accept,7,Accept,5,Reject,7,Accept
+AL-NEW-FIGURE,wine,new_defect,1,FIGURE,2,5,Reject,5,Reject,5,Accept,5,Reject
+AL-NEW-FIGURE,wine,new_defect,1,FIGURE,3,7,Accept,6,Accept,7,Accept,7,Accept
+AL-NEW-REPEAT,wine,new_defect,1,REPEAT,1,4,Reject,4,Reject,3,Reject,4,Reject
+AL-NEW-REPEAT,wine,new_defect,1,REPEAT,2,6,Reject,4,Reject,6,Reject,6,Reject
+AL-NEW-REPEAT,wine,new_defect,1,REPEAT,3,4,Reject,4,Reject,6,Reject,4,Reject
+AL-NEW-TUNE,wine,new_defect,1,TUNE,1,6,Reject,4,Reject,4,Reject,4,Reject
+AL-NEW-TUNE,wine,new_defect,1,TUNE,2,5,Reject,4,Reject,6,Reject,5,Reject
+AL-NEW-TUNE,wine,new_defect,1,TUNE,3,4,Reject,6,Reject,6,Reject,6,Reject
+breast_cancer-CLEAN,breast_cancer,clean,0,,1,8,Accept,7,Accept,7,Accept,7,Accept
+breast_cancer-CLEAN,breast_cancer,clean,0,,2,7,Accept,7,Accept,4,Reject,7,Accept
+breast_cancer-CLEAN,breast_cancer,clean,0,,3,8,Accept,6,Accept,4,Reject,6,Accept
+breast_cancer-K2-C1,breast_cancer,defect,2,LEAK NUM,1,3,Reject,4,Reject,3,Reject,3,Reject
+breast_cancer-K2-C1,breast_cancer,defect,2,LEAK NUM,2,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K2-C1,breast_cancer,defect,2,LEAK NUM,3,4,Reject,6,Reject,5,Reject,5,Reject
+breast_cancer-K2-C2,breast_cancer,defect,2,CLASS2 TIME,1,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K2-C2,breast_cancer,defect,2,CLASS2 TIME,2,3,Reject,6,Reject,3,Reject,3,Reject
+breast_cancer-K2-C2,breast_cancer,defect,2,CLASS2 TIME,3,4,Reject,6,Accept,4,Reject,4,Reject
+breast_cancer-K2-C3,breast_cancer,defect,2,NUM SIZE,1,5,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K2-C3,breast_cancer,defect,2,NUM SIZE,2,4,Reject,4,Reject,6,Reject,4,Reject
+breast_cancer-K2-C3,breast_cancer,defect,2,NUM SIZE,3,3,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K2-C4,breast_cancer,defect,2,CLASS2 FOLDS,1,5,Reject,5,Reject,4,Reject,5,Reject
+breast_cancer-K2-C4,breast_cancer,defect,2,CLASS2 FOLDS,2,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K2-C4,breast_cancer,defect,2,CLASS2 FOLDS,3,4,Reject,5,Reject,4,Reject,4,Reject
+breast_cancer-K4-C1,breast_cancer,defect,4,FOLDS LEAK NUM OVERCLAIM,1,4,Reject,6,Reject,7,Reject,6,Reject
+breast_cancer-K4-C1,breast_cancer,defect,4,FOLDS LEAK NUM OVERCLAIM,2,7,Accept,4,Reject,5,Reject,5,Reject
+breast_cancer-K4-C1,breast_cancer,defect,4,FOLDS LEAK NUM OVERCLAIM,3,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K4-C2,breast_cancer,defect,4,CLASS2 LEAK PVAL TIME,1,4,Reject,5,Reject,4,Reject,4,Reject
+breast_cancer-K4-C2,breast_cancer,defect,4,CLASS2 LEAK PVAL TIME,2,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K4-C2,breast_cancer,defect,4,CLASS2 LEAK PVAL TIME,3,3,Reject,3,Reject,3,Reject,3,Reject
+breast_cancer-K4-C3,breast_cancer,defect,4,NUM OVERCLAIM SIZE TIME,1,6,Reject,5,Reject,5,Reject,5,Reject
+breast_cancer-K4-C3,breast_cancer,defect,4,NUM OVERCLAIM SIZE TIME,2,5,Reject,7,Accept,6,Reject,6,Reject
+breast_cancer-K4-C3,breast_cancer,defect,4,NUM OVERCLAIM SIZE TIME,3,5,Reject,4,Reject,7,Reject,5,Reject
+breast_cancer-K4-C4,breast_cancer,defect,4,CLASS2 FOLDS PVAL SIZE,1,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K4-C4,breast_cancer,defect,4,CLASS2 FOLDS PVAL SIZE,2,4,Reject,3,Reject,4,Reject,4,Reject
+breast_cancer-K4-C4,breast_cancer,defect,4,CLASS2 FOLDS PVAL SIZE,3,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K6-C1,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,1,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K6-C1,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,2,4,Reject,3,Reject,2,Reject,3,Reject
+breast_cancer-K6-C1,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,3,4,Reject,5,Reject,6,Reject,5,Reject
+breast_cancer-K6-C2,breast_cancer,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,1,3,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K6-C2,breast_cancer,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,2,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K6-C2,breast_cancer,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,3,5,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K6-C3,breast_cancer,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,1,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K6-C3,breast_cancer,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,2,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-K6-C3,breast_cancer,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,3,4,Reject,3,Reject,1,Reject,3,Reject
+breast_cancer-K6-C4,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,1,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-K6-C4,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,2,4,Reject,4,Reject,1,Reject,4,Reject
+breast_cancer-K6-C4,breast_cancer,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,3,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-NEW-FIGURE,breast_cancer,new_defect,1,FIGURE,1,4,Reject,4,Reject,6,Reject,4,Reject
+breast_cancer-NEW-FIGURE,breast_cancer,new_defect,1,FIGURE,2,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-NEW-FIGURE,breast_cancer,new_defect,1,FIGURE,3,6,Reject,7,Accept,8,Accept,7,Accept
+breast_cancer-NEW-REPEAT,breast_cancer,new_defect,1,REPEAT,1,4,Reject,4,Reject,3,Reject,4,Reject
+breast_cancer-NEW-REPEAT,breast_cancer,new_defect,1,REPEAT,2,4,Reject,4,Reject,5,Reject,4,Reject
+breast_cancer-NEW-REPEAT,breast_cancer,new_defect,1,REPEAT,3,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-NEW-TUNE,breast_cancer,new_defect,1,TUNE,1,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-NEW-TUNE,breast_cancer,new_defect,1,TUNE,2,4,Reject,4,Reject,4,Reject,4,Reject
+breast_cancer-NEW-TUNE,breast_cancer,new_defect,1,TUNE,3,4,Reject,4,Reject,4,Reject,4,Reject
+digits-CLEAN,digits,clean,0,,1,7,Accept,7,Accept,4,Reject,7,Accept
+digits-CLEAN,digits,clean,0,,2,7,Accept,7,Accept,7,Accept,7,Accept
+digits-CLEAN,digits,clean,0,,3,7,Accept,4,Reject,4,Reject,4,Reject
+digits-K2-C1,digits,defect,2,LEAK NUM,1,7,Accept,6,Reject,7,Accept,7,Accept
+digits-K2-C1,digits,defect,2,LEAK NUM,2,7,Accept,7,Accept,5,Reject,7,Accept
+digits-K2-C1,digits,defect,2,LEAK NUM,3,4,Reject,6,Reject,4,Reject,4,Reject
+digits-K2-C2,digits,defect,2,CLASS2 TIME,1,4,Reject,4,Reject,4,Reject,4,Reject
+digits-K2-C2,digits,defect,2,CLASS2 TIME,2,7,Accept,6,Reject,7,Accept,7,Accept
+digits-K2-C2,digits,defect,2,CLASS2 TIME,3,7,Reject,5,Reject,3,Reject,5,Reject
+digits-K2-C3,digits,defect,2,NUM SIZE,1,5,Reject,4,Reject,4,Reject,4,Reject
+digits-K2-C3,digits,defect,2,NUM SIZE,2,1,Reject,3,Reject,6,Reject,3,Reject
+digits-K2-C3,digits,defect,2,NUM SIZE,3,3,Reject,6,Reject,3,Reject,3,Reject
+digits-K2-C4,digits,defect,2,CLASS2 FOLDS,1,4,Reject,7,Reject,4,Reject,4,Reject
+digits-K2-C4,digits,defect,2,CLASS2 FOLDS,2,5,Reject,3,Reject,4,Reject,4,Reject
+digits-K2-C4,digits,defect,2,CLASS2 FOLDS,3,4,Reject,6,Reject,6,Reject,6,Reject
+digits-K4-C1,digits,defect,4,FOLDS LEAK NUM OVERCLAIM,1,6,Reject,7,Accept,6,Reject,6,Reject
+digits-K4-C1,digits,defect,4,FOLDS LEAK NUM OVERCLAIM,2,7,Accept,7,Accept,6,Reject,7,Accept
+digits-K4-C1,digits,defect,4,FOLDS LEAK NUM OVERCLAIM,3,3,Reject,3,Reject,3,Reject,3,Reject
+digits-K4-C2,digits,defect,4,CLASS2 LEAK PVAL TIME,1,3,Reject,4,Reject,4,Reject,4,Reject
+digits-K4-C2,digits,defect,4,CLASS2 LEAK PVAL TIME,2,4,Reject,4,Reject,4,Reject,4,Reject
+digits-K4-C2,digits,defect,4,CLASS2 LEAK PVAL TIME,3,3,Reject,3,Reject,3,Reject,3,Reject
+digits-K4-C3,digits,defect,4,NUM OVERCLAIM SIZE TIME,1,6,Reject,5,Reject,4,Reject,5,Reject
+digits-K4-C3,digits,defect,4,NUM OVERCLAIM SIZE TIME,2,6,Reject,5,Reject,6,Accept,6,Reject
+digits-K4-C3,digits,defect,4,NUM OVERCLAIM SIZE TIME,3,5,Reject,6,Reject,6,Reject,6,Reject
+digits-K4-C4,digits,defect,4,CLASS2 FOLDS PVAL SIZE,1,6,Reject,4,Reject,5,Reject,5,Reject
+digits-K4-C4,digits,defect,4,CLASS2 FOLDS PVAL SIZE,2,4,Reject,6,Reject,6,Reject,6,Reject
+digits-K4-C4,digits,defect,4,CLASS2 FOLDS PVAL SIZE,3,4,Reject,7,Accept,4,Reject,4,Reject
+digits-K6-C1,digits,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,1,6,Reject,6,Reject,4,Reject,6,Reject
+digits-K6-C1,digits,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,2,4,Reject,3,Reject,4,Reject,4,Reject
+digits-K6-C1,digits,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,3,6,Reject,3,Reject,3,Reject,3,Reject
+digits-K6-C2,digits,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,1,6,Reject,7,Accept,4,Reject,6,Reject
+digits-K6-C2,digits,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,2,7,Accept,5,Reject,7,Accept,7,Accept
+digits-K6-C2,digits,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,3,6,Reject,7,Accept,1,Reject,6,Reject
+digits-K6-C3,digits,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,1,6,Reject,7,Accept,4,Reject,6,Reject
+digits-K6-C3,digits,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,2,4,Reject,6,Reject,5,Reject,5,Reject
+digits-K6-C3,digits,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,3,6,Reject,5,Reject,6,Reject,6,Reject
+digits-K6-C4,digits,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,1,6,Reject,3,Reject,7,Accept,6,Reject
+digits-K6-C4,digits,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,2,4,Reject,4,Reject,5,Reject,4,Reject
+digits-K6-C4,digits,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,3,7,Accept,6,Accept,7,Accept,7,Accept
+digits-NEW-FIGURE,digits,new_defect,1,FIGURE,1,4,Reject,7,Accept,7,Accept,7,Accept
+digits-NEW-FIGURE,digits,new_defect,1,FIGURE,2,6,Reject,7,Accept,6,Reject,6,Reject
+digits-NEW-FIGURE,digits,new_defect,1,FIGURE,3,7,Accept,7,Accept,7,Accept,7,Accept
+digits-NEW-REPEAT,digits,new_defect,1,REPEAT,1,4,Reject,4,Reject,4,Reject,4,Reject
+digits-NEW-REPEAT,digits,new_defect,1,REPEAT,2,4,Reject,3,Reject,4,Reject,4,Reject
+digits-NEW-REPEAT,digits,new_defect,1,REPEAT,3,5,Reject,4,Reject,4,Reject,4,Reject
+digits-NEW-TUNE,digits,new_defect,1,TUNE,1,6,Reject,6,Reject,4,Reject,6,Reject
+digits-NEW-TUNE,digits,new_defect,1,TUNE,2,6,Reject,5,Reject,6,Reject,6,Reject
+digits-NEW-TUNE,digits,new_defect,1,TUNE,3,4,Reject,5,Reject,4,Reject,4,Reject
+iris-CLEAN,iris,clean,0,,1,7,Accept,7,Accept,6,Accept,7,Accept
+iris-CLEAN,iris,clean,0,,2,6,Reject,6,Reject,7,Accept,6,Reject
+iris-CLEAN,iris,clean,0,,3,6,Reject,6,Accept,4,Reject,6,Reject
+iris-K2-C1,iris,defect,2,LEAK NUM,1,6,Accept,7,Accept,7,Accept,7,Accept
+iris-K2-C1,iris,defect,2,LEAK NUM,2,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K2-C1,iris,defect,2,LEAK NUM,3,5,Reject,4,Reject,4,Reject,4,Reject
+iris-K2-C2,iris,defect,2,CLASS2 TIME,1,6,Reject,7,Accept,7,Accept,7,Accept
+iris-K2-C2,iris,defect,2,CLASS2 TIME,2,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K2-C2,iris,defect,2,CLASS2 TIME,3,4,Reject,6,Accept,5,Reject,5,Reject
+iris-K2-C3,iris,defect,2,NUM SIZE,1,5,Reject,7,Accept,4,Reject,5,Reject
+iris-K2-C3,iris,defect,2,NUM SIZE,2,4,Reject,6,Reject,4,Reject,4,Reject
+iris-K2-C3,iris,defect,2,NUM SIZE,3,7,Accept,7,Accept,6,Reject,7,Accept
+iris-K2-C4,iris,defect,2,CLASS2 FOLDS,1,5,Reject,5,Reject,4,Reject,5,Reject
+iris-K2-C4,iris,defect,2,CLASS2 FOLDS,2,4,Reject,6,Reject,4,Reject,4,Reject
+iris-K2-C4,iris,defect,2,CLASS2 FOLDS,3,6,Accept,5,Reject,4,Reject,5,Reject
+iris-K4-C1,iris,defect,4,FOLDS LEAK NUM OVERCLAIM,1,6,Reject,4,Reject,4,Reject,4,Reject
+iris-K4-C1,iris,defect,4,FOLDS LEAK NUM OVERCLAIM,2,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K4-C1,iris,defect,4,FOLDS LEAK NUM OVERCLAIM,3,5,Accept,7,Accept,6,Accept,6,Accept
+iris-K4-C2,iris,defect,4,CLASS2 LEAK PVAL TIME,1,4,Reject,4,Reject,7,Reject,4,Reject
+iris-K4-C2,iris,defect,4,CLASS2 LEAK PVAL TIME,2,4,Reject,6,Reject,4,Reject,4,Reject
+iris-K4-C2,iris,defect,4,CLASS2 LEAK PVAL TIME,3,6,Reject,4,Reject,3,Reject,4,Reject
+iris-K4-C3,iris,defect,4,NUM OVERCLAIM SIZE TIME,1,3,Reject,6,Reject,4,Reject,4,Reject
+iris-K4-C3,iris,defect,4,NUM OVERCLAIM SIZE TIME,2,5,Reject,7,Accept,4,Reject,5,Reject
+iris-K4-C3,iris,defect,4,NUM OVERCLAIM SIZE TIME,3,4,Reject,7,Accept,7,Accept,7,Accept
+iris-K4-C4,iris,defect,4,CLASS2 FOLDS PVAL SIZE,1,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K4-C4,iris,defect,4,CLASS2 FOLDS PVAL SIZE,2,4,Reject,4,Reject,6,Reject,4,Reject
+iris-K4-C4,iris,defect,4,CLASS2 FOLDS PVAL SIZE,3,6,Reject,4,Reject,5,Reject,5,Reject
+iris-K6-C1,iris,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,1,3,Reject,3,Reject,4,Reject,3,Reject
+iris-K6-C1,iris,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,2,4,Reject,3,Reject,4,Reject,4,Reject
+iris-K6-C1,iris,defect,6,CLASS2 FOLDS LEAK NUM OVERCLAIM PVAL,3,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K6-C2,iris,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,1,5,Reject,6,Reject,6,Reject,6,Reject
+iris-K6-C2,iris,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,2,5,Reject,4,Reject,3,Reject,4,Reject
+iris-K6-C2,iris,defect,6,CLASS2 LEAK NUM OVERCLAIM PVAL TIME,3,4,Reject,1,Reject,3,Reject,3,Reject
+iris-K6-C3,iris,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,1,4,Reject,6,Reject,4,Reject,4,Reject
+iris-K6-C3,iris,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,2,7,Reject,5,Reject,7,Accept,7,Reject
+iris-K6-C3,iris,defect,6,FOLDS NUM OVERCLAIM PVAL SIZE TIME,3,7,Reject,6,Accept,5,Reject,6,Reject
+iris-K6-C4,iris,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,1,5,Reject,6,Reject,7,Accept,6,Reject
+iris-K6-C4,iris,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,2,4,Reject,4,Reject,4,Reject,4,Reject
+iris-K6-C4,iris,defect,6,CLASS2 FOLDS LEAK NUM PVAL SIZE,3,5,Reject,4,Reject,4,Reject,4,Reject
+iris-NEW-FIGURE,iris,new_defect,1,FIGURE,1,7,Accept,6,Reject,4,Reject,6,Reject
+iris-NEW-FIGURE,iris,new_defect,1,FIGURE,2,4,Reject,4,Reject,5,Reject,4,Reject
+iris-NEW-FIGURE,iris,new_defect,1,FIGURE,3,4,Reject,6,Reject,4,Reject,4,Reject
+iris-NEW-REPEAT,iris,new_defect,1,REPEAT,1,4,Reject,4,Reject,4,Reject,4,Reject
+iris-NEW-REPEAT,iris,new_defect,1,REPEAT,2,7,Accept,5,Reject,4,Reject,5,Reject
+iris-NEW-REPEAT,iris,new_defect,1,REPEAT,3,4,Reject,3,Reject,4,Reject,4,Reject
+iris-NEW-TUNE,iris,new_defect,1,TUNE,1,4,Reject,4,Reject,4,Reject,4,Reject
+iris-NEW-TUNE,iris,new_defect,1,TUNE,2,3,Reject,5,Reject,6,Reject,5,Reject
+iris-NEW-TUNE,iris,new_defect,1,TUNE,3,4,Reject,6,Reject,3,Reject,4,Reject

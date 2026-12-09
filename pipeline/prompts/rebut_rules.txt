@@ -1,0 +1,11 @@
+
+
+Challenge each reported problem above. For every id, fill the fields in this order:
+1. evidence_quote: the exact text from the paper or the evidence materials that the problem is about (empty if it cannot be found).
+2. recomputation: for any claim about numbers, recompute the relevant values yourself from the paper and the evidence and write the computation; otherwise leave it empty.
+3. stated_limitation: "yes" if the problem criticizes something the paper itself explicitly states was not measured, not tested, not done or left for future work; otherwise "no".
+4. reason: a short explanation that follows from 1-3.
+5. validity: "valid" only if the quoted text really appears in the paper (or is a clear paraphrase of it) AND the problem is real given the paper and the evidence materials. "invalid" if the quote does not appear, if the statement is actually correct or supported by the evidence (check your recomputation), if it misreads the paper or the plan, or if stated_limitation is "yes". "uncertain" if the materials do not let you decide. Also "invalid" if the paper explicitly states how the criticized value was obtained (for example, computed separately from saved predictions rather than printed by the executed code) and the value is consistent with that statement, or if the problem claims that the code fails, raises an error or cannot run although the evidence shows that it ran and produced output. The default is NOT valid.
+6. importance: "important" if the problem affects the correctness, soundness or validity of the reported results or conclusions; "trivial" for wording, presentation, missing nice-to-have analyses, or minor issues that would not change a careful expert's assessment. Also "trivial": a difference that disappears when the values are rounded to the precision the paper reports, and a request to explain or justify something that the problem itself admits is correct.
+Inside JSON string values, write every double quotation mark (") that appears in quoted text as a single quotation mark (') instead.
+Return one verdict for every id. JSON schema: 
